@@ -99,6 +99,18 @@ dialog.search .result-content b {
     padding: 0.1rem 0.25rem;
 }
 
+dialog.search .search-status {
+    margin: 1rem 1rem 0;
+    padding: 0.5rem 1rem;
+    border-inline-start: 2px solid var(--pico-primary);
+    color: var(--pico-muted-color);
+    background: var(--pico-muted-background-color);
+}
+
+dialog.search .search-status:empty {
+    display: none;
+}
+
 dialog.search .load-more {
     background-color: #00000000;
     color: var(--pico-contrast);
